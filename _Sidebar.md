@@ -1,3 +1,3 @@
-Sugerir tema
-Enviar artigo
-Revisar um artigo
+* Sugerir tema
+* Enviar artigo
+* Revisar um artigo
